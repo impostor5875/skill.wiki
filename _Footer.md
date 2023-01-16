@@ -1,1 +1,1 @@
-the
+the bodies have persistent velocity
